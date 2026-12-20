@@ -252,6 +252,7 @@ contactForm?.addEventListener("submit", async (event) => {
   }
 
   .form-field {
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -270,14 +271,13 @@ contactForm?.addEventListener("submit", async (event) => {
   .form-field textarea {
     width: 100%;
     border: 0;
-    border-bottom: 1px solid var(--color-border-light);
+    border-bottom: 1px solid var(--color-text-muted-dark);
     border-radius: 0;
     background: transparent;
     color: var(--color-text-dark);
     font: inherit;
     font-size: 1rem;
     padding: 14px 0;
-    outline: none;
     transition:
       border-color var(--transition-medium),
       color var(--transition-medium);
@@ -286,11 +286,11 @@ contactForm?.addEventListener("submit", async (event) => {
   .form-field input::placeholder,
   .form-field textarea::placeholder {
     color: var(--color-text-dark-muted);
-    opacity: 0.7;
+    opacity: 1;
   }
 
   .form-field select {
-    appearance: none;
+    appearance: auto;
     cursor: pointer;
   }
 
@@ -313,7 +313,7 @@ contactForm?.addEventListener("submit", async (event) => {
   }
 
   .contact-form__submit .button {
-    border-color: var(--color-border-light);
+    border-color: var(--color-text-muted-dark);
     color: var(--color-text-dark);
   }
 
@@ -350,18 +350,22 @@ contactForm?.addEventListener("submit", async (event) => {
     
 .contact-form__intro {
   grid-template-columns: 1fr;
-  gap: var(--space-md);
-  padding-block: var(--space-xl) var(--space-md);
+  gap: 10px;
+  padding-block: 24px 16px;
 }
 
+    .contact-form__label { padding-top: 0; }
+    .contact-form__label .eyebrow { margin-bottom: 0; }
+    .contact-form__heading p { font-size: 1rem; line-height: 1.5; }
+    .form-field { margin-bottom: 18px; }
 
     .contact-form__form {
       margin-left: 0;
     }
 
     .contact-form h2 {
-      margin-bottom: var(--space-lg);
-      font-size: clamp(2.5rem, 10vw, 3.5rem);
+      margin-bottom: 8px;
+      font-size: clamp(1.6rem, 6vw, 2.2rem);
       line-height: 1;
     }
 

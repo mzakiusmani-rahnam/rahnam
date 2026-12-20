@@ -275,13 +275,14 @@
 
   .metrics {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
 
     border-top: 1px solid #26303a;
   }
 
   .metric {
-    
+    min-width: 0;
+    overflow-wrap: anywhere;
 
     padding: 26px 22px 24px 0;
 
@@ -360,7 +361,7 @@
 
     margin-top: 48px;
 
-    color: #59636d;
+    color: #7f8993;
 
     font-size: 0.65rem;
     letter-spacing: 0.14em;
@@ -390,8 +391,11 @@
     max-width: 650px;
   }
 
+}
+
+@media (max-width: 1000px) {
   .metrics {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .metric:nth-child(2) {

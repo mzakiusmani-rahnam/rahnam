@@ -137,6 +137,7 @@ h3,
 h4 {
   font-weight: 500;
   letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
 }
 
 h1 {
@@ -214,7 +215,7 @@ p {
 }
 
 .button--light {
-  border-color: var(--color-border-light);
+  border-color: var(--color-text-muted-dark);
   color: var(--color-text-dark);
 }
 
@@ -264,6 +265,16 @@ p {
   color: var(--color-text-dark);
 }
 
+/* Keep muted text and focus indicators legible on warm-white surfaces. */
+:is(.section--light, .about-section, .about-story, .about-journey,
+    .about-cta, .case-study-transformation, .contact-form,
+    .insights-featured, .insights-cta, .services-expertise, .services-cta) {
+  --color-text-muted: #475667;
+  --color-text-muted-dark: #475667;
+  --color-text-dark-muted: #475667;
+  --color-focus: #475667;
+}
+
 .section--light p {
   color: var(--color-text-muted-dark);
 }
@@ -306,7 +317,7 @@ p {
    ========================================================= */
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid var(--color-focus, var(--color-accent));
   outline-offset: 4px;
 }
 
