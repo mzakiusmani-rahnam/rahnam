@@ -1,0 +1,44 @@
+[
+ {
+ "slug":"international-checkout",
+ "category":"International growth",
+ "title":"Why a £95 basket can look like £125 at checkout",
+ "summary":"A practical way to trace a price discrepancy from the product page to the final payment screen.",
+ "topic":"growth",
+ "intro":"Imagine a shopper in London who adds £95 of clothing to a basket. The checkout switches to rupees. The shopper checks the exchange rate, gets a figure closer to £125 and closes the tab. What would you check first?",
+ "sections":[
+ ["Rebuild the same basket","Start with the exact sizes, quantities, discount code and delivery country. A promotion may have expired, a free item may have dropped out or a delivery threshold may have changed. Use a clean browser session and repeat the journey on a phone. Stop before paying.","Write down the displayed currency and amount at four points — product page, basket, checkout and payment screen. Keep merchandise, shipping, tax and discounts on separate lines. Comparing a product subtotal with a delivered total can send the investigation in the wrong direction."],
+ ["Find the first difference","Suppose the goods still convert to £95, shipping adds £20 and tax adds £10. The arithmetic works. The shopper’s surprise tells you where to improve the explanation of delivery costs. Now suppose the goods alone convert to £125. Investigate the market price, discount eligibility and exchange rate used for display.","Check which system sets the actual charge. A storefront currency display and a payment provider can use different rates or currencies. Record the time and rate used in the comparison. Avoid promising an exact bank conversion."],
+ ["Make the next purchase easier","If customers will pay in rupees, say so beside the basket total before they start checkout. For example, “Prices in GBP are estimates. You’ll pay in INR. Your bank determines the final GBP amount.” Use that wording only where it matches the payment flow.","Repeat the journey after the fix. Then compare checkout completion and currency-related enquiries for the affected market. A global average can hide a problem that affects just one country."]
+ ],
+ "cta":"Discuss an international checkout issue"
+ },
+ {
+ "slug":"shopify-migration",
+ "category":"Shopify",
+ "title":"The first order I would test before a Shopify migration",
+ "summary":"Use one difficult order to check discounts, stock, fulfilment and refunds before switching platforms.",
+ "topic":"technology",
+ "intro":"For a fashion retailer, I would start with two sizes of the same garment, a promotion and a customer who later returns one item. That single order gives the ecommerce, warehouse and finance teams something concrete to review together.",
+ "sections":[
+ ["Agree on the expected result","Choose a realistic promotion. For example, two items priced at £60 and £40 receive a 20% discount. Before shipping and tax, the customer pays £80. With a proportional discount, the two lines should show £48 and £32.","Write down the expected refund under the store’s actual returns policy. A bundle rule might change the discount when an item is returned. Settle that question before anyone starts adjusting the integration."],
+ ["Follow both sizes into the warehouse","Use a test environment with sandbox payments and customer notifications contained. Check which SKU the order system receives for each size, which location reserves it and what the customer sees when one item ships first.","Return the smaller item. Confirm that the correct variant becomes available for sale only after the warehouse accepts it. Check the refund against the payment record and the daily sales report. A correct customer email alone cannot tell you whether stock and finance agree."],
+ ["Turn the rehearsal into a launch decision","Record the expected result, actual result, owner and retest date for each discrepancy. I would hold a launch for an incorrect charge, lost order or wrong stock movement. A minor formatting issue can usually be scheduled separately.","Add further tests for your highest-volume payment method, international orders, failed payments and cancellations. This first order is a starting point for deciding where the migration carries the most risk."]
+ ],
+ "cta":"Discuss a Shopify migration"
+ },
+ {
+ "slug":"weekly-ecommerce-review",
+ "category":"Fractional leadership",
+ "title":"What to decide in a weekly ecommerce review",
+ "summary":"Turn a drop in sales into one testable decision with an owner, a measure and a review date.",
+ "topic":"fractional-leadership",
+ "intro":"A weekly report says traffic rose 20% and orders fell. Marketing wants a new campaign. Merchandising wants a discount. Before spending money on either, I would ask which shoppers stopped buying.",
+ "sections":[
+ ["Start with the arithmetic","Take a store that had 10,000 visits and 200 orders last week. This week it has 12,000 visits and 180 orders. Conversion fell from 2% to 1.5%. That is half a percentage point, or a 25% relative decline.","Check that both weeks use the same definition of a visit and an order. Look for changes to tracking and compare similar trading days. Then split the figures by device, market and channel to see where the change is concentrated."],
+ ["Ask what changed for that group","Suppose visits to a mobile campaign doubled while orders from that campaign stayed flat. Open its landing page on a phone. Can a shopper buy the advertised colour and size at the promised price? Is the offer still active?","If popular sizes sold out on Tuesday, a bigger advertising budget could send more shoppers to unavailable products. Ask the inventory lead when replenishment is due and have merchandising identify comparable items with stock."],
+ ["Close with one decision","Write a short action everyone can read. For example, “By Thursday, the merchandising lead will move available sizes to the top of the campaign collection. On Monday we’ll compare orders per 1,000 campaign visits and check gross margin per order.”","Record other changes running at the same time. A before-and-after comparison can guide the next decision, although it cannot establish cause on its own. Open the next meeting with the result and decide whether to keep, revise or reverse the change."]
+ ],
+ "cta":"Discuss fractional ecommerce leadership"
+ }
+]

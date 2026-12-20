@@ -47,7 +47,7 @@
 
       <div class="contact-form__row">
         <div class="form-field">
-          <label for="company">Company</label>
+          <label for="company">Company (optional)</label>
           <input
             type="text"
             id="company"
@@ -58,7 +58,7 @@
         </div>
 
         <div class="form-field">
-          <label for="challenge">What can I help with?</label>
+          <label for="challenge">What can I help with? (optional)</label>
 
           <select id="challenge" name="challenge">
             <option value="" selected>Select an area</option>
@@ -91,7 +91,7 @@
         </button>
 
         <span class="contact-form__note">
-         Your enquiry will be sent securely.
+         Please leave out passwords, payment details and customer records.
         </span>
       </div>
 
@@ -107,6 +107,8 @@
 </section>
 
 <script>
+import { signalLead } from "../lib/rahnam";
+let submitting = false;
   
 const contactForm = document.querySelector<HTMLFormElement>(
   ".contact-form__form",
@@ -126,6 +128,7 @@ const contactFunctionUrl =
 
 contactForm?.addEventListener("submit", async (event) => {
   event.preventDefault();
+  if (submitting) return;
 
   if (!contactForm || !contactStatus || !contactSubmitButton) {
     return;
@@ -161,6 +164,7 @@ contactForm?.addEventListener("submit", async (event) => {
     return;
   }
 
+  submitting = true;
   contactSubmitButton.disabled = true;
   contactStatus.textContent = "Sending your message…";
   contactStatus.hidden = false;
@@ -183,11 +187,13 @@ contactForm?.addEventListener("submit", async (event) => {
     contactStatus.textContent =
       "Thank you for reaching out. Your message has been sent successfully.";
 
+    signalLead();
     contactForm.reset();
   } catch {
     contactStatus.textContent =
       "We couldn't send your message just now. Please try again shortly.";
   } finally {
+    submitting = false;
     contactSubmitButton.disabled = false;
   }
 });

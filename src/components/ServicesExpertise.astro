@@ -1,161 +1,49 @@
-<section class="services-expertise">
-
-  <div class="container">
-
-    <div class="services-expertise__intro reveal">
-
-      <div class="services-expertise__label">
-        <span class="eyebrow">Areas of Expertise</span>
-      </div>
-
-      <div class="services-expertise__heading">
-
-        <h2>
-          Where strategy meets
-          <span>practical execution.</span>
-        </h2>
-
-        <p>
-          RAHNAM brings commercial thinking, digital expertise and hands-on
-          execution across the areas that have the greatest impact on growth.
-        </p>
-
-      </div>
-
-    </div>
-
-
-    <div class="services-expertise__list">
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">01</div>
-
-        <div class="expertise-item__main">
-          <h3>Ecommerce Strategy</h3>
-
-          <p>
-            Defining priorities, identifying opportunities and building
-            practical roadmaps that connect commercial goals with digital
-            execution.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Strategy &amp; planning
-        </div>
-
-      </article>
-
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">02</div>
-
-        <div class="expertise-item__main">
-          <h3>Commerce &amp; Technology</h3>
-
-          <p>
-            Building and improving digital commerce platforms through
-            Shopify, migrations, integrations and smarter systems.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Platforms &amp; systems
-        </div>
-
-      </article>
-
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">03</div>
-
-        <div class="expertise-item__main">
-          <h3>Conversion &amp; CRO</h3>
-
-          <p>
-            Finding friction across the customer journey and improving
-            the digital experience to turn more traffic into meaningful
-            commercial outcomes.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Performance &amp; optimisation
-        </div>
-
-      </article>
-
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">04</div>
-
-        <div class="expertise-item__main">
-          <h3>Customer Experience</h3>
-
-          <p>
-            Connecting discovery, purchase and post-purchase experiences
-            to make digital commerce easier for customers and stronger
-            for the business.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Journey &amp; experience
-        </div>
-
-      </article>
-
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">05</div>
-
-        <div class="expertise-item__main">
-          <h3>International Growth</h3>
-
-          <p>
-            Helping businesses expand into new markets across currencies,
-            payments, shipping, technology and operational foundations.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Markets &amp; expansion
-        </div>
-
-      </article>
-
-
-      <article class="expertise-item reveal">
-
-        <div class="expertise-item__number">06</div>
-
-        <div class="expertise-item__main">
-          <h3>AI &amp; Automation</h3>
-
-          <p>
-            Identifying practical opportunities to use AI and automation
-            to reduce repetitive work, improve efficiency and create
-            leverage.
-          </p>
-        </div>
-
-        <div class="expertise-item__category">
-          Efficiency &amp; scale
-        </div>
-
-      </article>
-
-    </div>
-
-  </div>
-
+<section class="services-expertise" id="capabilities">
+<div class="container">
+<div class="services-expertise__intro reveal">
+<div class="services-expertise__label">
+<span class="eyebrow">Capabilities</span>
+</div>
+<div class="services-expertise__heading">
+<h2>How I can help</h2>
+</div>
+</div>
+<div class="services-expertise__list">
+<article id="strategy" class="expertise-item reveal">
+<div class="expertise-item__number">01</div>
+<div class="expertise-item__main">
+<h3>Ecommerce strategy and leadership</h3>
+<p>Choose which commercial problems your team should tackle first.</p>
+<p>Review channel performance, margin and operational constraints. Agree on a priority list, owners and a weekly trading review.</p>
+</div>
+</article>
+<article id="conversion" class="expertise-item reveal">
+<div class="expertise-item__number">02</div>
+<div class="expertise-item__main">
+<h3>Conversion and customer experience</h3>
+<p>Find where shoppers lose confidence, from the first click to checkout.</p>
+<p>Review mobile journeys, availability, product information and payment steps. Turn the findings into a ranked list of tests with a measure of success for each.</p>
+</div>
+</article>
+<article id="shopify" class="expertise-item reveal">
+<div class="expertise-item__number">03</div>
+<div class="expertise-item__main">
+<h3>Shopify migration and integrations</h3>
+<p>Plan a platform move around the way your business takes and fulfils orders.</p>
+<p>Map catalogue data, URLs, inventory and payment flows. Rehearse orders, cancellations and refunds before launch.</p>
+</div>
+</article>
+<article id="international" class="expertise-item reveal">
+<div class="expertise-item__number">04</div>
+<div class="expertise-item__main">
+<h3>International growth and operations</h3>
+<p>Check what customers in a new market will see, pay and receive.</p>
+<p>Review currency display, delivery terms, returns and order handling. Identify launch blockers and manual tasks that can be simplified.</p>
+</div>
+</article>
+</div>
+</div>
 </section>
-
 
 <style>
 
@@ -211,7 +99,7 @@
 
   .expertise-item {
     display: grid;
-    grid-template-columns: 80px minmax(0, 1fr) 220px;
+    grid-template-columns: 80px minmax(0, 1fr);
     gap: var(--space-lg);
     align-items: start;
 
@@ -253,6 +141,8 @@
     font-size: 0.95rem;
     line-height: 1.7;
   }
+
+  .expertise-item p + p { margin-top: 14px; }
 
   .expertise-item__category {
     padding-top: 7px;

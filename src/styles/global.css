@@ -364,3 +364,8 @@ p {
     padding-block: var(--space-2xl);
   }
 }
+
+/* Shared links and anchor offsets for the new editorial content. */
+[id] { scroll-margin-top: 108px; }
+.text-link { text-decoration: underline; text-underline-offset: .25em; }
+.button { white-space: normal; text-align: center; }
